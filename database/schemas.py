@@ -16,3 +16,7 @@ class UpdateBlog(ORMBase):
 class ShowUser(ORMBase):
     email: EmailStr
     password: str
+
+class ShowUserWithBlogs(ORMBase):
+    email: EmailStr
+    blogs: list[ShowBlog] = []
